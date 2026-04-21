@@ -1,0 +1,3 @@
+PyQt6==6.6.1
+ebooklib==0.18
+lxml==4.9.3

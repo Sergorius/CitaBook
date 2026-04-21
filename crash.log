@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "C:\Users\kushn\OneDrive\Desktop\PMproject\ui\main_window.py", line 798, in find_quotes
+    print(f"Поиск текста: '{search_text}'")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kushn\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-4: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\kushn\OneDrive\Desktop\PMproject\ui\main_window.py", line 821, in find_quotes
+    print(f"Ошибка поиска: {e}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kushn\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-5: character maps to <undefined>
